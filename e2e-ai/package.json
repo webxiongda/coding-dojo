@@ -1,0 +1,8 @@
+{
+  "name": "e2e-ai-practice",
+  "version": "0.1.0",
+  "description": "End-to-end AI development pipeline practice: PRD -> contract -> audit -> metrics.",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

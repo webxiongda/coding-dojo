@@ -1,0 +1,56 @@
+# Coding Dojo · 四条主线学习道场
+
+> 把《出活路》里的战略变成**能跑、能自测、能内化**的练习场。每条主线都有真实代码 + 测试用例 + 讲解，按「先自己写 → 跑测试 → 看参考 → 复述」的循环练，把能力练进脑子里。
+
+## 核心学习法：Feynman + TDD 闭环
+
+```text
+① 读题（看 docs/ 里的目标与约束）
+      ↓
+② 自己写（先别看 src/ 参考答案）
+      ↓
+③ 跑测试（make test，红→绿）
+      ↓
+④ 对参考（看 src/ 实现，找差距）
+      ↓
+⑤ 复述（合上电脑，用自己的话讲一遍 / 白板重写）
+```
+
+**每周节奏**：每条主线每周 2–3 次，每次 45 分钟。③ 跑绿不算完，⑤ 复述不出来 = 没学会。
+
+## 四条主线
+
+| 主线 | 目录 | 技术栈 | 练什么 | 验收命令 |
+|---|---|---|---|---|
+| ① Java + 前端全栈 | [`java-fullstack/`](./java-fullstack/) | Java 21 + Spring Boot + JUnit | 幂等、缓存、事务分层 | `make test-java` |
+| ② LeetCode 高频 | [`leetcode/`](./leetcode/) | Java 21 + JUnit 参数化 | Hot 100 核心套路 | `make test-leetcode` |
+| ③ 高星开源 CLI | [`opensource-cli/`](./opensource-cli/) | Node 24 内置 test | 做一个真实可用的工具 | `make test-cli` |
+| ④ 端到端 AI 实践 | [`e2e-ai/`](./e2e-ai/) | Node 24 内置 test | PRD→契约→审计流水线 | `make test-e2e` |
+
+## 快速开始
+
+```bash
+# 一次性跑全部用例，全绿才算通关
+make test
+
+# 单独练某条主线
+make test-java
+make test-leetcode
+make test-cli
+make test-e2e
+```
+
+每个目录的 `README.md` 里有该主线的**练习清单、通过标准和进阶提示**。
+
+## 为什么这样设计
+
+- **可验证**：每条主线都有自动化测试，"学会了"有客观标准，不靠感觉。
+- **可内化**：测试用例就是出题人；先写后看，逼你真正思考。
+- **不堆玩具**：Java 主线做真实后端场景（幂等/缓存/事务），CLI 主线做能发布的真工具，AI 主线做可量化提效的流水线。
+- **持续可查**：GitHub Actions 每次推送自动跑全部用例，进度可见。
+
+详细的 18–24 个月排期见 [`docs/学习路线图.md`](./docs/学习路线图.md)。
+
+## License
+
+MIT

@@ -1,0 +1,10 @@
+# Java / Maven
+**/target/
+*.class
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+*.swp
